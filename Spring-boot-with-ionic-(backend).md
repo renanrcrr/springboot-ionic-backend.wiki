@@ -6,6 +6,12 @@ I will explore a comprehensive conceptual model as a case study to showcase the 
 
 ---
 
+## 📌 Requirements
+* Spring boot 3.4.5
+* Java SE 17
+* Ionic
+* JPA => Hibernate
+
 ## 📌 Topics Covered
 
 ### 📊 Understanding UML Diagrams
