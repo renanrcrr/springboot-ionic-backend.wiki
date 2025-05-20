@@ -1,5 +1,3 @@
-# Welcome to the springboot-ionic-backend wiki!
-
 # 📘 General Objective
 
 The case study is for demonstrate, in practice, how a conceptual model (domain model at the analysis level) can be implemented using the **object-oriented paradigm**, applying industry standards and best practices.
